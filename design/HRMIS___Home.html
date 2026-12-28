@@ -1,0 +1,1426 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRMIS | Human Resource Management Information System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80e467346496c435===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'orangebd-orange': '#F7941D',
+        'orangebd-charcoal': '#4C4D4F',
+        'orangebd-orange-tint': '#FFEEE1',
+        'orangebd-orange-deep': '#8C4F00',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#F7941D',
+        'light-on-primary': '#111C2D',
+        'light-primary-container': '#FFEEE1',
+        'light-on-primary-container': '#4B2800',
+        'light-secondary': '#111C2D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E3E2E4',
+        'light-on-secondary-container': '#1A1C1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FA',
+        'light-surface-container': '#F1F0F2',
+        'light-surface-container-high': '#E3E2E4',
+        'light-on-surface': '#111C2D',
+        'light-on-surface-variant': '#4C4D4F',
+        'light-outline': '#767779',
+        'light-outline-variant': '#E3E2E4',
+        'dark-primary': '#F7941D',
+        'dark-on-primary': '#111C2D',
+        'dark-primary-container': '#4B2800',
+        'dark-on-primary-container': '#FFDCBF',
+        'dark-secondary': '#FFB874',
+        'dark-on-secondary': '#2D1600',
+        'dark-secondary-container': '#263143',
+        'dark-on-secondary-container': '#D8E3FB',
+        'dark-surface': '#111C2D',
+        'dark-surface-container-low': '#1A2436',
+        'dark-surface-container': '#263143',
+        'dark-surface-container-high': '#3C475A',
+        'dark-on-surface': '#FDFBFF',
+        'dark-on-surface-variant': '#BCC7DE',
+        'dark-outline': '#8691A7',
+        'dark-outline-variant': '#3C475A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- GLOBAL STICKY HEADER -->
+  <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg h-[72px] flex items-center justify-between gap-gutter-md">
+      <!-- Brand Lockup -->
+      <a href="#home" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary rounded">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded bg-light-secondary flex items-center justify-center shrink-0">
+            <span class="font-headline text-title-lg text-orangebd-orange font-bold leading-none">H</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface font-bold leading-tight tracking-tight">HRMIS</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant leading-tight">by OrangeBD</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Primary Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-5">
+        <a href="#home" class="font-label text-label-md text-orangebd-orange-deep font-semibold py-2 transition-colors duration-state-change">Home</a>
+
+        <!-- Solutions Mega Menu Trigger -->
+        <div class="relative">
+          <button id="solutions-menu-btn" type="button" aria-expanded="false" aria-controls="solutions-mega-menu" class="inline-flex items-center gap-1 font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-secondary rounded">
+            <span>Solutions</span>
+            <span id="solutions-chevron" class="material-symbols-outlined text-[18px] transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+
+        <a href="#why-hrmis" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">Why HRMIS</a>
+        <a href="#integrations" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">Integrations</a>
+        <a href="#resources" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">Resources</a>
+        <a href="#pricing" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">Pricing</a>
+        <a href="#about" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">About OrangeBD</a>
+        <a href="#contact" class="font-label text-label-md text-light-on-surface hover:text-orangebd-orange-deep py-2 transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="hidden lg:flex items-center gap-gutter-md shrink-0">
+        <a href="#login" class="font-label text-label-lg text-light-on-surface hover:text-orangebd-orange-deep px-2 py-2 transition-colors duration-state-change">Login</a>
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;final-cta&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded font-body text-label-lg shadow-sm hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary active:scale-[0.99] transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Request a Demo</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- SOLUTIONS MEGA MENU (12 HRMIS Modules) -->
+    <div id="solutions-mega-menu" hidden class="border-t border-light-outline-variant bg-light-surface shadow-[0_16px_40px_-8px_rgba(17,28,45,0.12)]">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg py-gutter-xl">
+        <div class="flex items-center justify-between mb-gutter-lg pb-gutter-md border-b border-light-outline-variant">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface">12 Integrated HRMIS Modules</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Deploy the full enterprise suite or start with the core modules your organization needs.</p>
+          </div>
+          <a href="../solutions/SolutionsOverview.html" onclick="closeMegaMenu()" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+            <span>View All Modules</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-2">Core &amp; Structure</h3>
+            <a href="../solutions-employees/Employees.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">badge</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Employees</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Unified staff profiles &amp; records</div>
+              </div>
+            </a>
+            <a href="../solutions-organization/OrganizationManagement.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">account_tree</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Organization Management</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Departments, grades &amp; org charts</div>
+              </div>
+            </a>
+            <a href="../solutions-compliance/Compliance.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">verified_user</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Compliance</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Labor laws, policies &amp; audits</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-2">Time &amp; Payroll</h3>
+            <a href="../solutions-attendance/Attendance.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">schedule</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Attendance</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Biometric &amp; geo-fenced tracking</div>
+              </div>
+            </a>
+            <a href="../solutions-leave/Leave.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">event_available</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Leave</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Balances, accruals &amp; approvals</div>
+              </div>
+            </a>
+            <a href="../solutions-payroll/Payroll.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">payments</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Payroll</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Salary runs, tax &amp; payslips</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-2">Talent Lifecycle</h3>
+            <a href="../solutions-recruitment/Recruitment.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">person_search</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Recruitment</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Hiring pipelines &amp; interviews</div>
+              </div>
+            </a>
+            <a href="../solutions-performance/Performance.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">trending_up</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Performance</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">KPIs, OKRs &amp; appraisals</div>
+              </div>
+            </a>
+            <a href="../solutions-training/TrainingDevelopment.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">school</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Training &amp; Development</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Programs &amp; skill matrices</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider px-2">Self-Service &amp; Exit</h3>
+            <a href="../solutions-ess/EmployeeSelfService.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">smartphone</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Employee Self Service (ESS)</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Payslips, leave &amp; profile portal</div>
+              </div>
+            </a>
+            <a href="../solutions-mss/ManagerSelfService.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">supervisor_account</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Manager Self Service (MSS)</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Team approvals &amp; oversight</div>
+              </div>
+            </a>
+            <a href="../solutions-separation/SeparationExit.html" onclick="closeMegaMenu()" class="flex items-start gap-gutter-sm p-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep mt-0.5" aria-hidden="true">logout</span>
+              <div>
+                <div class="font-title text-label-lg text-light-on-surface">Separation &amp; Exit</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">Clearance &amp; final settlement</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-lg py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="#home" class="font-label text-label-lg text-orangebd-orange-deep py-2">Home</a>
+        <a href="../solutions/SolutionsOverview.html" class="font-label text-label-lg text-light-on-surface py-2">Solutions (12 Modules)</a>
+        <a href="#why-hrmis" class="font-label text-label-lg text-light-on-surface py-2">Why HRMIS</a>
+        <a href="#integrations" class="font-label text-label-lg text-light-on-surface py-2">Integrations</a>
+        <a href="#resources" class="font-label text-label-lg text-light-on-surface py-2">Resources</a>
+        <a href="#pricing" class="font-label text-label-lg text-light-on-surface py-2">Pricing</a>
+        <a href="#about" class="font-label text-label-lg text-light-on-surface py-2">About OrangeBD</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface py-2">Contact</a>
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center gap-gutter-md">
+          <a href="#login" class="font-label text-label-lg text-light-on-surface py-2">Login</a>
+          <button type="button" onclick="document.getElementById(&#39;final-cta&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="flex-1 bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded font-label text-label-lg">Request a Demo</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="flex-1">
+
+    <!-- 1. HERO SECTION -->
+    <section class="bg-light-surface py-section-md lg:py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-2 self-start bg-light-primary-container text-light-on-primary-container px-3 py-1.5 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-orangebd-orange" aria-hidden="true"></span>
+            <span class="font-label text-label-sm">HRMIS by OrangeBD</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            Simplify HR. Empower People. Transform Your Workplace.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Manage your entire employee lifecycle with one integrated HRMIS platform. From recruitment and attendance to payroll, performance, and employee self-service, simplify HR operations and make smarter workforce decisions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;final-cta&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded font-body text-label-lg shadow-sm hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Request a Demo</span>
+            </button>
+
+            <!-- COMPONENT: button-tertiary -->
+            <a href="#overview" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-on-surface border border-light-outline-variant px-gutter-lg py-3 rounded font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Explore HRMIS</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Realistic HRMIS Hero Dashboard Mockup -->
+        <div class="lg:col-span-7">
+          <div class="bg-light-surface border border-light-outline-variant rounded-lg shadow-[0_12px_36px_-8px_rgba(17,28,45,0.10)] overflow-hidden">
+            <!-- Mockup Window Bar -->
+            <div class="bg-light-surface-container-low border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant ml-2">HRMIS Control Center — Sample Data</span>
+              </div>
+              <span class="font-label text-label-sm bg-light-primary-container text-light-on-primary-container px-2.5 py-0.5 rounded-full">Live Sync</span>
+            </div>
+
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <!-- Top 4 KPIs: Total Employees, Active Employees, Present Today, Absent Today -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-3">
+                  <div class="font-label text-label-sm text-light-on-surface-variant">Total Employees</div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">1,480</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant mt-0.5">All branches</div>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-3">
+                  <div class="font-label text-label-sm text-light-on-surface-variant">Active Employees</div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">1,432</div>
+                  <div class="font-label text-label-sm text-success mt-0.5 tabular-nums">96.8% active</div>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-3">
+                  <div class="font-label text-label-sm text-light-on-surface-variant">Present Today</div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">1,348</div>
+                  <div class="font-label text-label-sm text-orangebd-orange-deep mt-0.5 tabular-nums">94.1% on-site</div>
+                </div>
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-3">
+                  <div class="font-label text-label-sm text-light-on-surface-variant">Absent Today</div>
+                  <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">84</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant mt-0.5 tabular-nums">62 on leave</div>
+                </div>
+              </div>
+
+              <!-- Middle Row: Pending Leave Requests + Monthly Payroll Summary -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md flex flex-col justify-between gap-2">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-label-lg text-light-on-surface">Pending Leave Requests</span>
+                    <span class="font-mono text-label-sm bg-light-primary-container text-light-on-primary-container px-2 py-0.5 rounded-full tabular-nums">24 Pending</span>
+                  </div>
+                  <div class="flex flex-col gap-1.5 text-body-sm">
+                    <div class="flex items-center justify-between py-1 border-b border-light-outline-variant">
+                      <span class="text-light-on-surface">Annual Leave (14)</span>
+                      <span class="font-label text-label-sm text-orangebd-orange-deep">Awaiting MSS</span>
+                    </div>
+                    <div class="flex items-center justify-between py-1">
+                      <span class="text-light-on-surface">Medical / Casual (10)</span>
+                      <span class="font-label text-label-sm text-light-on-surface-variant">HR Review</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md flex flex-col justify-between gap-2">
+                  <div class="flex items-center justify-between">
+                    <span class="font-title text-label-lg text-light-on-surface">Monthly Payroll Summary</span>
+                    <span class="font-label text-label-sm text-success">Verified</span>
+                  </div>
+                  <div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums">BDT 6.42M</div>
+                    <div class="font-body text-body-sm text-light-on-surface-variant mt-0.5 tabular-nums">1,432 payslips ready • Dec cycle</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Row: Employee Distribution -->
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-label-lg text-light-on-surface">Employee Distribution</span>
+                  <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">1,480 Total</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-gutter-lg gap-y-2">
+                  <div>
+                    <div class="flex justify-between font-body text-body-sm mb-1">
+                      <span class="text-light-on-surface">Operations &amp; Delivery</span>
+                      <span class="font-mono tabular-nums text-light-on-surface">540 (36%)</span>
+                    </div>
+                    <div class="w-full h-2 bg-light-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-orangebd-orange rounded-full" style="width: 36%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between font-body text-body-sm mb-1">
+                      <span class="text-light-on-surface">Engineering &amp; IT</span>
+                      <span class="font-mono tabular-nums text-light-on-surface">420 (28%)</span>
+                    </div>
+                    <div class="w-full h-2 bg-light-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-light-secondary rounded-full" style="width: 28%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between font-body text-body-sm mb-1">
+                      <span class="text-light-on-surface">Sales &amp; Support</span>
+                      <span class="font-mono tabular-nums text-light-on-surface">310 (21%)</span>
+                    </div>
+                    <div class="w-full h-2 bg-light-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-orangebd-orange rounded-full" style="width: 21%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between font-body text-body-sm mb-1">
+                      <span class="text-light-on-surface">Finance &amp; Admin</span>
+                      <span class="font-mono tabular-nums text-light-on-surface">210 (15%)</span>
+                    </div>
+                    <div class="w-full h-2 bg-light-surface-container rounded-full overflow-hidden">
+                      <div class="h-full bg-light-secondary rounded-full" style="width: 15%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HRMIS OVERVIEW -->
+    <section id="overview" class="bg-light-surface-container-low py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-3xl mx-auto text-center flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Platform Overview</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+            Everything You Need to Manage Your Workforce
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Disconnected spreadsheets and standalone attendance tools slow down HR teams and create costly payroll errors. HRMIS by OrangeBD unifies every core HR workflow—from hiring and daily attendance to statutory payroll, appraisals, and compliance—inside one secure, centralized system.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg mt-gutter-xl">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">database</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">Single Source of Truth</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Maintain one accurate employee record across departments, branches, and reporting lines.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sync_alt</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">Automated Workflows</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Attendance logs and leave approvals flow directly into monthly payroll calculations.</p>
+            </div>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">policy</span>
+            </span>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">Audit-Ready Governance</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Role-based permissions, approval trails, and statutory compliance built in from day one.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HRMIS MODULES (All 12 Modules) -->
+    <section id="modules-grid" class="bg-light-surface py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="max-w-2xl">
+            <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Complete Suite</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+              12 Integrated HRMIS Modules
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2 text-pretty">
+              Deploy the entire suite or activate modules progressively as your organization scales.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+          <!-- 1. Employees -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Employees</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Centralized digital personnel files, employment histories, contracts, and searchable directory.</p>
+            </div>
+            <a href="../solutions-employees/Employees.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 2. Recruitment -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Recruitment</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Manage job requisitions, applicant tracking, interview scoring, and offer approvals.</p>
+            </div>
+            <a href="../solutions-recruitment/Recruitment.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 3. Attendance -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Attendance</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Real-time biometric integration, shift rosters, geo-fenced check-ins, and overtime logs.</p>
+            </div>
+            <a href="../solutions-attendance/Attendance.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 4. Leave -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Leave</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Automated leave accruals, policy rules, holiday calendars, and multi-tier approval routing.</p>
+            </div>
+            <a href="../solutions-leave/Leave.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 5. Payroll -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Payroll</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Automated salary processing, tax &amp; provident fund deductions, bank advice, and payslips.</p>
+            </div>
+            <a href="../solutions-payroll/Payroll.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 6. Performance -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">trending_up</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Performance</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Goal setting, KPI &amp; OKR tracking, structured appraisal cycles, and review scorecards.</p>
+            </div>
+            <a href="../solutions-performance/Performance.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 7. Training & Development -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Training &amp; Development</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Plan skill programs, track session attendance, manage certifications, and close skill gaps.</p>
+            </div>
+            <a href="../solutions-training/TrainingDevelopment.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 8. Employee Self Service (ESS) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">smartphone</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Employee Self Service (ESS)</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Empower staff to apply for leave, download payslips, and update personal info anytime.</p>
+            </div>
+            <a href="../solutions-ess/EmployeeSelfService.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 9. Manager Self Service (MSS) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">supervisor_account</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Manager Self Service (MSS)</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Give department heads one-click approvals, team attendance visibility, and review tools.</p>
+            </div>
+            <a href="../solutions-mss/ManagerSelfService.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 10. Organization Management -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Organization Management</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Define companies, branches, departments, pay grades, and dynamic reporting hierarchies.</p>
+            </div>
+            <a href="../solutions-organization/OrganizationManagement.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 11. Compliance -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Compliance</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Enforce labor policies, track document expirations, and maintain complete audit logs.</p>
+            </div>
+            <a href="../solutions-compliance/Compliance.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- 12. Separation & Exit -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)] flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+              </span>
+              <h3 class="font-title text-title-lg text-light-on-surface">Separation &amp; Exit</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">Standardize resignations, departmental clearance checklists, exit interviews, and settlements.</p>
+            </div>
+            <a href="../solutions-separation/SeparationExit.html" class="inline-flex items-center gap-1 font-label text-label-lg text-orangebd-orange-deep hover:underline">
+              <span>Explore Module</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EMPLOYEE LIFECYCLE WORKFLOW -->
+    <section id="lifecycle" class="bg-light-surface-container-low py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">End-to-End Journey</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+            Complete Employee Lifecycle in One Flow
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2 text-pretty">
+            Every stage connects automatically—eliminating duplicate data entry from first application to final clearance.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">01</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Recruitment</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Sourcing &amp; selection</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">02</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Onboarding</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Joining &amp; orientation</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">03</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Employee Management</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Core profile &amp; role</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">04</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Attendance</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Daily logs &amp; shifts</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">05</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Leave</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Balances &amp; approvals</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">06</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Payroll</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Salaries &amp; deductions</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">07</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Performance</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">KPIs &amp; appraisals</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container font-mono text-label-lg flex items-center justify-center shrink-0">08</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Training &amp; Development</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Upskilling &amp; growth</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-orangebd-orange-deep" aria-hidden="true">arrow_forward</span>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+            <span class="w-9 h-9 rounded bg-light-secondary text-light-on-secondary font-mono text-label-lg flex items-center justify-center shrink-0">09</span>
+            <div class="flex-1">
+              <div class="font-title text-title-md text-light-on-surface">Separation &amp; Exit</div>
+              <div class="font-body text-body-sm text-light-on-surface-variant">Clearance &amp; settlement</div>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LARGE DASHBOARD PREVIEW -->
+    <section class="bg-light-surface py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="max-w-2xl">
+            <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Inside HRMIS</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+              Clarity Across Every HR Operation
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Dashboard preview views">
+            <button type="button" data-dash-tab="workforce" class="dash-tab-btn bg-light-secondary text-light-on-secondary px-3.5 py-2 rounded font-label text-label-md">Workforce &amp; Attendance</button>
+            <button type="button" data-dash-tab="payroll" class="dash-tab-btn bg-light-surface text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-md hover:bg-light-surface-container-low">Payroll Cycle</button>
+          </div>
+        </div>
+
+        <!-- Large Software Frame -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg shadow-[0_16px_48px_-12px_rgba(17,28,45,0.10)] overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- Mock Sidebar -->
+            <aside class="lg:col-span-3 bg-light-secondary text-light-on-secondary p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-2 pb-gutter-md border-b border-dark-outline-variant">
+                <span class="w-7 h-7 rounded bg-orangebd-orange text-light-on-primary font-headline font-bold flex items-center justify-center text-body-sm">H</span>
+                <span class="font-headline text-title-md text-light-on-secondary">HRMIS Workspace</span>
+              </div>
+              <div class="flex flex-col gap-1 font-label text-label-md">
+                <div class="bg-dark-surface-container text-orangebd-orange px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+                  <span>Executive Overview</span>
+                </div>
+                <div class="text-dark-on-surface-variant px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">badge</span>
+                  <span>Employee Directory</span>
+                </div>
+                <div class="text-dark-on-surface-variant px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">schedule</span>
+                  <span>Biometric Attendance</span>
+                </div>
+                <div class="text-dark-on-surface-variant px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_available</span>
+                  <span>Leave Approvals</span>
+                </div>
+                <div class="text-dark-on-surface-variant px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">payments</span>
+                  <span>Payroll Processing</span>
+                </div>
+                <div class="text-dark-on-surface-variant px-3 py-2 rounded flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">trending_up</span>
+                  <span>Appraisals &amp; KPIs</span>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Mock Main Canvas -->
+            <div class="lg:col-span-9 p-gutter-lg bg-light-surface-container-low">
+              <!-- Panel 1: Workforce & Attendance -->
+              <div id="dash-panel-workforce" class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">Daily Attendance &amp; Leave Queue</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">Real-time sync across Head Office &amp; 6 Regional Branches</p>
+                  </div>
+                  <span class="font-mono text-label-sm bg-light-surface border border-light-outline-variant px-3 py-1.5 rounded text-light-on-surface">Sample Preview</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Attendance Rate</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">94.1%</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">On-Time Check-In</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">1,284</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Late Arrivals</div>
+                    <div class="font-headline text-headline-md text-orangebd-orange-deep tabular-nums mt-1">64</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Approved Leave</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">62</div>
+                  </div>
+                </div>
+
+                <!-- Clean Data Table -->
+                <div class="bg-light-surface border border-light-outline-variant rounded overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                    <thead>
+                      <tr class="border-b border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant">
+                        <th class="py-3 px-4">Employee</th>
+                        <th class="py-3 px-4">Department</th>
+                        <th class="py-3 px-4">Request Type</th>
+                        <th class="py-3 px-4">Duration</th>
+                        <th class="py-3 px-4">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-light-outline-variant font-body text-body-sm">
+                      <tr>
+                        <td class="py-3 px-4 font-semibold text-light-on-surface">Farhana Rahman</td>
+                        <td class="py-3 px-4 text-light-on-surface-variant">Engineering</td>
+                        <td class="py-3 px-4 text-light-on-surface">Annual Leave</td>
+                        <td class="py-3 px-4 font-mono tabular-nums text-light-on-surface-variant">3 Days</td>
+                        <td class="py-3 px-4"><span class="bg-light-primary-container text-light-on-primary-container px-2.5 py-0.5 rounded-full font-label text-label-sm">Pending MSS</span></td>
+                      </tr>
+                      <tr>
+                        <td class="py-3 px-4 font-semibold text-light-on-surface">Mahmudul Hasan</td>
+                        <td class="py-3 px-4 text-light-on-surface-variant">Finance</td>
+                        <td class="py-3 px-4 text-light-on-surface">Medical Leave</td>
+                        <td class="py-3 px-4 font-mono tabular-nums text-light-on-surface-variant">2 Days</td>
+                        <td class="py-3 px-4"><span class="bg-success text-on-success px-2.5 py-0.5 rounded-full font-label text-label-sm">Approved</span></td>
+                      </tr>
+                      <tr>
+                        <td class="py-3 px-4 font-semibold text-light-on-surface">Sadia Afrin</td>
+                        <td class="py-3 px-4 text-light-on-surface-variant">Operations</td>
+                        <td class="py-3 px-4 text-light-on-surface">Casual Leave</td>
+                        <td class="py-3 px-4 font-mono tabular-nums text-light-on-surface-variant">1 Day</td>
+                        <td class="py-3 px-4"><span class="bg-success text-on-success px-2.5 py-0.5 rounded-full font-label text-label-sm">Approved</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Panel 2: Payroll Cycle -->
+              <div id="dash-panel-payroll" hidden class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="font-headline text-headline-sm text-light-on-surface">December 2026 Payroll Disbursement</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant">Automated gross-to-net calculation with tax &amp; provident fund</p>
+                  </div>
+                  <span class="font-label text-label-sm bg-success text-on-success px-3 py-1 rounded-full">Ready for Bank Advice</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Gross Payroll</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">BDT 7.18M</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Tax &amp; PF Withheld</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">BDT 0.76M</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Net Payable</div>
+                    <div class="font-headline text-headline-md text-orangebd-orange-deep tabular-nums mt-1">BDT 6.42M</div>
+                  </div>
+                  <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+                    <div class="font-label text-label-sm text-light-on-surface-variant">Payslips Generated</div>
+                    <div class="font-headline text-headline-md text-light-on-surface tabular-nums mt-1">1,432</div>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-md flex flex-col gap-3">
+                  <div class="font-title text-label-lg text-light-on-surface">Payroll Verification Checklist</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm font-body text-body-sm">
+                    <div class="flex items-center gap-2 text-light-on-surface"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span> Attendance &amp; Overtime Locked</div>
+                    <div class="flex items-center gap-2 text-light-on-surface"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span> Statutory Tax Slabs Applied</div>
+                    <div class="flex items-center gap-2 text-light-on-surface"><span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span> ESS Payslip Portal Ready</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KEY BENEFITS -->
+    <section class="bg-light-surface-container-low py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Measurable Impact</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+            Key Benefits for Modern Organizations
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">bolt</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Reduce Manual HR Work</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Eliminate repetitive spreadsheet entry across attendance reconciliation, leave tracking, and monthly salary runs.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">speed</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Improve Operational Efficiency</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Accelerate approvals and cross-department handoffs with automated routing and instant notifications.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">folder_shared</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Centralize Employee Information</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Keep contracts, compliance documents, attendance history, and appraisals in one secure directory.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">visibility</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Increase Transparency</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Give employees and managers clear visibility into leave balances, shift schedules, and review criteria.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">insights</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Improve Decision Making</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Turn workforce attendance, attrition, and payroll cost data into actionable executive reports.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-orangebd-orange-deep" aria-hidden="true">sentiment_satisfied</span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Enhance Employee Experience</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Deliver fast self-service access for payslips, leave requests, and profile updates from any device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. DESIGNED FOR EVERY HR STAKEHOLDER -->
+    <section class="bg-light-surface py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Role-Based Experience</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+            Designed for Every HR Stakeholder
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary text-light-on-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+            </span>
+            <h3 class="font-title text-title-lg text-light-on-surface">HR Administrators</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Automate payroll cycles, configure leave &amp; shift policies, enforce compliance, and generate audit-ready reports in minutes.</p>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary text-light-on-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">supervisor_account</span>
+            </span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Managers</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Approve team leave requests, monitor daily attendance, and conduct structured KPI appraisals from Manager Self Service.</p>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary text-light-on-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            </span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Employees</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Check leave balances, submit requests, download monthly payslips, and track training goals through Employee Self Service.</p>
+          </article>
+
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-secondary text-light-on-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">monitoring</span>
+            </span>
+            <h3 class="font-title text-title-lg text-light-on-surface">Leadership</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Gain real-time visibility into headcount distribution, payroll budgets, and workforce productivity across every branch.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. MODULE INTEGRATION OVERVIEW (Visual Connection Diagram) -->
+    <section id="integrations" class="bg-light-surface-container-low py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-2xl mx-auto text-center mb-gutter-xl">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Connected Architecture</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+            How HRMIS Modules Connect
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2 text-pretty">
+            Every module reads from and writes to the same central Employee &amp; Organization core—no manual file transfers required.
+          </p>
+        </div>
+
+        <!-- Clean Hub-and-Spoke Visual Diagram -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-xl shadow-[0_4px_20px_-2px_rgba(17,28,45,0.05)]">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-center">
+            <!-- Left Connected Pillars -->
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <div class="font-title text-title-md text-light-on-surface">Recruitment &amp; Separation</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Hires auto-create profiles; exits trigger clearance</div>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep shrink-0" aria-hidden="true">east</span>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <div class="font-title text-title-md text-light-on-surface">Attendance &amp; Leave</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Daily logs &amp; approved leave feed payroll</div>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep shrink-0" aria-hidden="true">east</span>
+              </div>
+            </div>
+
+            <!-- Central Core Hub -->
+            <div class="bg-light-secondary text-light-on-secondary rounded-lg p-gutter-xl text-center flex flex-col items-center gap-gutter-sm border-2 border-orangebd-orange">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-orangebd-orange text-light-on-primary">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">hub</span>
+              </span>
+              <h3 class="font-headline text-headline-sm text-light-on-secondary">Core Employee &amp; Organization Hub</h3>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Unified Profiles • Org Hierarchy • Role Permissions • Compliance Audit Trail</p>
+            </div>
+
+            <!-- Right Connected Pillars -->
+            <div class="flex flex-col gap-gutter-md">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep shrink-0" aria-hidden="true">west</span>
+                <div>
+                  <div class="font-title text-title-md text-light-on-surface">Payroll &amp; Compliance</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">Automated salary, tax, and statutory filings</div>
+                </div>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-orangebd-orange-deep shrink-0" aria-hidden="true">west</span>
+                <div>
+                  <div class="font-title text-title-md text-light-on-surface">Performance, Training, ESS &amp; MSS</div>
+                  <div class="font-body text-body-sm text-light-on-surface-variant">KPIs, upskilling, and self-service portals</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WHY CHOOSE HRMIS? -->
+    <section id="why-hrmis" class="bg-light-surface py-section-md border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Why OrangeBD</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
+            Why Choose HRMIS?
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Engineered by Orange Business Development Limited with over 20 years of enterprise and public-sector software delivery experience.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+            <h3 class="font-title text-title-lg text-light-on-surface">Centralized HR Management</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Consolidate multi-branch employee data, contracts, and org structures in one governed platform.</p>
+          </div>
+          <div class="border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+            <h3 class="font-title text-title-lg text-light-on-surface">Integrated Workflows</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Connect recruitment, attendance, leave, payroll, and exit clearance without manual handoffs.</p>
+          </div>
+          <div class="border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+            <h3 class="font-title text-title-lg text-light-on-surface">Workforce Visibility</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Monitor real-time attendance, leave trends, and payroll summaries from executive dashboards.</p>
+          </div>
+          <div class="border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+            <h3 class="font-title text-title-lg text-light-on-surface">Employee Self-Service</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Reduce HR ticket volume by empowering staff and managers with dedicated ESS and MSS portals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section id="resources" class="bg-light-surface-container-low py-section-md">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg">
+        <div class="max-w-3xl mx-auto">
+          <div class="text-center mb-gutter-xl">
+            <span class="font-label text-label-sm text-orangebd-orange-deep uppercase tracking-wider">Common Questions</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface mt-1">
+              Frequently Asked Questions
+            </h2>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details open class="group bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Can we deploy HRMIS on-cloud or on-premise?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Yes. HRMIS by OrangeBD supports both managed cloud hosting and dedicated on-premise or private data-center deployments.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Does HRMIS integrate with biometric attendance devices?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Yes. Our Attendance module syncs directly with standard biometric terminals and REST APIs for real-time shift and overtime tracking.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Can we start with core modules and add more later?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Yes. You can begin with Employees, Attendance, Leave, and Payroll, then activate Recruitment, Performance, or Training whenever your team is ready.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">How long does implementation and data migration take?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant group-open:rotate-180 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Typical implementations go live in 2 to 4 weeks, including employee master-data import, policy configuration, and HR/manager training.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FINAL CTA -->
+    <section id="final-cta" class="bg-light-secondary text-light-on-secondary py-section-md">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+        <div class="max-w-2xl">
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-secondary">
+            Ready to Transform Your HR Operations?
+          </h2>
+          <p class="font-body text-body-lg text-dark-on-surface-variant mt-2">
+            Schedule a personalized walkthrough with OrangeBD&#39;s HRMIS specialists.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded font-body text-label-lg shadow-sm hover:brightness-95 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Request a Demo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer id="contact" class="bg-light-secondary text-light-on-secondary border-t border-dark-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg py-section-md">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Brand & Intro -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-3">
+            <div class="bg-light-surface rounded px-2.5 py-1.5 inline-flex items-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBLFe9tnuW66V1QABn-NPxpIZFXIxWEjR-C0vjDCuJnsqZAJrMCG_Ki26OYGKB2GGMV596VADfRotGEYKFc8x5bjTYpcCi2KiUlx61tFWu4lRdemHUk21uoAYA917gU88OHZh1TZ_LNGJL2FxJxBNTnCGa-H3VyVzgWdPwFBk2DBq9J5yXxNCYsDtSCewhS_9qRzdSv4JOeezVUDoFVv8W86OfRVHHmmSyDjIpq_9NEwmxYBLltX8MmBm6" alt="OrangeBD Logo" class="h-6 w-auto object-contain" data-stitch-original-src="487f81d7ad23cc88===../../uploads/orangebd-logo-01-f7cb26.png">
+            </div>
+            <span class="font-headline text-title-lg text-light-on-secondary font-bold">HRMIS</span>
+          </div>
+          <p class="font-body text-body-sm text-dark-on-surface-variant max-w-sm">
+            HRMIS by OrangeBD is a comprehensive, enterprise-grade Human Resource Management Information System engineered by Orange Business Development Limited to streamline workforce, attendance, payroll, and talent operations.
+          </p>
+          <div class="flex flex-col gap-1.5 font-body text-body-sm text-dark-on-surface-variant pt-gutter-xs">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[18px] text-orangebd-orange mt-0.5" aria-hidden="true">location_on</span>
+              <span>Lane 1, House 171 (3rd–5th Floor), Baridhara DOHS, Dhaka-1206, Bangladesh</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-orangebd-orange" aria-hidden="true">mail</span>
+              <span>info@orangebd.com</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-orangebd-orange" aria-hidden="true">call</span>
+              <span>+88 01713-243677</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-label-lg text-light-on-secondary">Product</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-dark-on-surface-variant">
+            <li><a href="#home" class="hover:text-orangebd-orange transition-colors duration-state-change">Overview</a></li>
+            <li><a href="#why-hrmis" class="hover:text-orangebd-orange transition-colors duration-state-change">Why HRMIS</a></li>
+            <li><a href="#integrations" class="hover:text-orangebd-orange transition-colors duration-state-change">Integrations</a></li>
+            <li><a href="#pricing" class="hover:text-orangebd-orange transition-colors duration-state-change">Pricing</a></li>
+            <li><a href="#final-cta" class="hover:text-orangebd-orange transition-colors duration-state-change">Request a Demo</a></li>
+            <li><a href="#login" class="hover:text-orangebd-orange transition-colors duration-state-change">Customer Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Module Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-label-lg text-light-on-secondary">Modules</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-dark-on-surface-variant">
+            <li><a href="../solutions-employees/Employees.html" class="hover:text-orangebd-orange transition-colors duration-state-change">Employees</a></li>
+            <li><a href="../solutions-attendance/Attendance.html" class="hover:text-orangebd-orange transition-colors duration-state-change">Attendance &amp; Leave</a></li>
+            <li><a href="../solutions-payroll/Payroll.html" class="hover:text-orangebd-orange transition-colors duration-state-change">Payroll</a></li>
+            <li><a href="../solutions-recruitment/Recruitment.html" class="hover:text-orangebd-orange transition-colors duration-state-change">Recruitment</a></li>
+            <li><a href="../solutions-performance/Performance.html" class="hover:text-orangebd-orange transition-colors duration-state-change">Performance</a></li>
+            <li><a href="../solutions-ess/EmployeeSelfService.html" class="hover:text-orangebd-orange transition-colors duration-state-change">ESS &amp; MSS</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-label-lg text-light-on-secondary">Company</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-dark-on-surface-variant">
+            <li><a href="#about" class="hover:text-orangebd-orange transition-colors duration-state-change">About OrangeBD</a></li>
+            <li><a href="#about" class="hover:text-orangebd-orange transition-colors duration-state-change">Security &amp; ISO</a></li>
+            <li><a href="#about" class="hover:text-orangebd-orange transition-colors duration-state-change">Partner Program</a></li>
+            <li><a href="#contact" class="hover:text-orangebd-orange transition-colors duration-state-change">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-label-lg text-light-on-secondary">Resources</h3>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-dark-on-surface-variant">
+            <li><a href="#resources" class="hover:text-orangebd-orange transition-colors duration-state-change">Documentation</a></li>
+            <li><a href="#resources" class="hover:text-orangebd-orange transition-colors duration-state-change">Case Studies</a></li>
+            <li><a href="#resources" class="hover:text-orangebd-orange transition-colors duration-state-change">HR Compliance Guides</a></li>
+            <li><a href="#resources" class="hover:text-orangebd-orange transition-colors duration-state-change">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-gutter-xl pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-body text-body-sm text-dark-on-surface-variant">
+        <p>© Orange Business Development Limited. All Rights Reserved.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#privacy" class="hover:text-orangebd-orange transition-colors duration-state-change">Privacy Policy</a>
+          <a href="#terms" class="hover:text-orangebd-orange transition-colors duration-state-change">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const solBtn = document.getElementById('solutions-menu-btn');
+      const solMenu = document.getElementById('solutions-mega-menu');
+      const solChevron = document.getElementById('solutions-chevron');
+      const mobBtn = document.getElementById('mobile-menu-btn');
+      const mobMenu = document.getElementById('mobile-menu');
+
+      window.closeMegaMenu = function () {
+        if (!solMenu) return;
+        solMenu.hidden = true;
+        solBtn.setAttribute('aria-expanded', 'false');
+        solChevron.classList.remove('rotate-180');
+      };
+
+      if (solBtn && solMenu) {
+        solBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !solMenu.hidden;
+          solMenu.hidden = isOpen;
+          solBtn.setAttribute('aria-expanded', String(!isOpen));
+          solChevron.classList.toggle('rotate-180', !isOpen);
+        });
+        document.addEventListener('click', function (e) {
+          if (!solMenu.hidden && !solMenu.contains(e.target) && !solBtn.contains(e.target)) {
+            window.closeMegaMenu();
+          }
+        });
+      }
+
+      if (mobBtn && mobMenu) {
+        mobBtn.addEventListener('click', function () {
+          const isOpen = !mobMenu.hidden;
+          mobMenu.hidden = isOpen;
+          mobBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+
+      const tabBtns = document.querySelectorAll('.dash-tab-btn');
+      const workforcePanel = document.getElementById('dash-panel-workforce');
+      const payrollPanel = document.getElementById('dash-panel-payroll');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const tab = btn.getAttribute('data-dash-tab');
+          tabBtns.forEach(function (b) {
+            b.className = 'dash-tab-btn bg-light-surface text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-md hover:bg-light-surface-container-low';
+          });
+          btn.className = 'dash-tab-btn bg-light-secondary text-light-on-secondary px-3.5 py-2 rounded font-label text-label-md';
+          if (tab === 'workforce') {
+            workforcePanel.hidden = false;
+            payrollPanel.hidden = true;
+          } else {
+            workforcePanel.hidden = true;
+            payrollPanel.hidden = false;
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
